@@ -1,0 +1,9 @@
+@model AppUser
+<p>
+    <b> @Model.FullName </b> isimli kullanıcıyı silmek istiyor musunuz?
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Evet</button>
+        <a asp-action="Index" class="btn btn-primary">Hayır</a>
+    </form>
+</p>
